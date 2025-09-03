@@ -1,12 +1,40 @@
-# React + Vite
+# Página Busca de Filmes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Visão Geral
 
-Currently, two official plugins are available:
+Projeto do curso Full Stack do programa +Prati. O objetivo é criar uma aplicação em React que consome a API do TMDB (The Movie Database) para permitir que os usuários busquem filmes e visualizem os detalhes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Funcionalidades Implementadas
 
-## Expanding the ESLint configuration
+### 🔍 Página de Busca
+- Campo de texto para o usuário inserir o termo de busca.
+- Lista de resultados que inclui:
+  - Pôster do filme
+  - Título
+  - Ano de lançamento
+  - Botão para visualizar detalhes do filme.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📄 Paginação
+- Navegação entre as páginas de resultados para facilitar a busca.
+
+### Página de Detalhes
+- Exibição de informações completas sobre o filme selecionado, incluindo:
+  - Diretor
+  - Elenco
+  - Sinopse
+  - Avaliação
+
+## 🛠️ Tecnologias Utilizadas
+- **React (Vite)**: Para construção da interface do usuário.
+- **JavaScript (ES6+)**: Linguagem de programação utilizada.
+- **CSS**: Estilização da aplicação.
+- **API TMDB**: Fonte de dados para filmes.
+
+## 📥 Instruções para Uso
+
+### Clonar o Repositório
+
+Para clonar o repositório, execute o seguinte comando:
+
+```bash
+git clone https://github.com/seu-usuario/seu-repositorio.git

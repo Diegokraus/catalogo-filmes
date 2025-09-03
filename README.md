@@ -1,4 +1,6 @@
 # Página Busca de Filmes
+<img src="https://github.com/user-attachments/assets/11f95d3b-0563-45a9-9ec3-f054e424e932" width="500" />
+
 
 ## 📌 Visão Geral
 
